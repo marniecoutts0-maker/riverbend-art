@@ -79,3 +79,48 @@ Adjust upward for: framing, exceptional finish/detail, iconic subject matter, or
 
 ### When in doubt, ask Copilot
 Share the painting details (size, medium, subject, finish level, how long it took) and current sold comps from this list, and ask for a pricing recommendation. The more context you give, the better the suggestion.
+
+## Discount Codes (Newsletter / Promotions)
+
+Lets you give newsletter subscribers (e.g. "Riverbend First Look") a code for a
+percentage off an original painting's price. Currently live: **GLOW** — 30% off
+Glacier Glow originals.
+
+### How it works
+- Codes live in `js/config.js`, in the `DISCOUNT_CODES` object.
+- They only apply to the **original-painting buy panel** (the PayPal panel shown
+  in the lightbox for available originals) — not print orders.
+- The "Have a discount code?" prompt only appears on paintings a code could
+  actually apply to, so browsing a piece with no active code shows nothing extra.
+- Entering a valid code updates the displayed price (shows the old price struck
+  through) and is what actually gets charged at checkout.
+
+### Adding a new code
+Edit `js/config.js` and add an entry to `DISCOUNT_CODES`:
+
+```js
+const DISCOUNT_CODES = {
+    'GLOW': { percentOff: 30, appliesToSeries: 'glacier-glow', label: 'First Look — 30% off Glacier Glow originals' },
+
+    // Add new codes here, following the same shape:
+    // 'YOURCODE': { percentOff: 20, appliesToSeries: 'some-series', label: 'Description for your own reference' }
+};
+```
+
+- `percentOff` — the discount percentage.
+- `appliesToSeries` — matches the `series` value on paintings in `paintings.json`
+  (e.g. `glacier-glow`). Omit this field entirely to let a code apply to *any*
+  original painting.
+- `label` — not shown to site visitors; it's just for your own reference when
+  reading the config file later.
+- Codes are matched case-insensitively (visitors can type `glow`, `Glow`, or `GLOW`).
+
+### Important limitation
+This is a **client-side-only** feature — there's no backend validating the final
+order total (same as the rest of checkout today). It's fine for low-volume,
+relationship-based promotions like newsletter perks, but isn't meant to withstand
+a determined person poking at browser dev tools to change the price. Don't rely
+on it for anything where that would be a real problem.
+
+To retire a code, just delete its entry (or comment it out) from `DISCOUNT_CODES`
+and redeploy.
