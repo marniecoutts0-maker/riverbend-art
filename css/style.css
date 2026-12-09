@@ -1176,6 +1176,16 @@ p {
     color: var(--color-accent);
 }
 
+.about__process-link {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+}
+
+.about__process-link a {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
 /* --- Bone Art Section (About Page) --- */
 .bone-art {
     background: var(--color-bg-warm);
@@ -1608,6 +1618,13 @@ p {
 .footer__signup-link:hover {
     color: var(--color-text);
     border-color: var(--color-text);
+}
+
+.footer__sep {
+    display: inline-block;
+    margin: 0.75rem 0.5rem 0;
+    font-size: 0.8rem;
+    color: var(--color-text-muted);
 }
 
 /* --- Collector Email Signup --- */
