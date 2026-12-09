@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>See It in Person — Riverbend Art</title>
+    <meta name="description" content="See Riverbend Art in person — current gallery locations, consignment partners, and how to arrange a meet-up to preview a piece or discuss a commission.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Config + Analytics -->
+    <script src="js/config.js"></script>
+    <script src="js/analytics.js"></script>
+</head>
+<body>
+
+    <!-- Always-on Brand Link (mobile, all pages) -->
+    <a href="index.html" class="nav__brand nav__brand--fixed">Riverbend Art</a>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <ul class="nav__links" id="navLinks">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li class="nav__item nav__item--has-submenu">
+                <span class="nav__link-group">
+                    <a href="gallery.html" class="nav__link">Art for Sale</a>
+                    <button type="button" class="nav__submenu-toggle" aria-expanded="false" aria-label="Toggle Art for Sale submenu">
+                        <span class="nav__submenu-caret" aria-hidden="true"></span>
+                    </button>
+                </span>
+                <ul class="nav__submenu">
+                    <li><a href="gallery.html?filter=originals" class="nav__sublink">Originals</a></li>
+                    <li><a href="gallery.html?filter=print-collection" class="nav__sublink">Prints</a></li>
+                </ul>
+            </li>
+            <li><a href="in-person.html" class="nav__link nav__link--active">See It in Person</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+        </ul>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1 class="page-header__title">See It in Person</h1>
+        <p class="page-header__subtitle">Color, texture, and scale rarely translate through a screen &mdash; here&rsquo;s where you can see the work for yourself.</p>
+    </header>
+
+    <!-- Current Locations -->
+    <section class="section" style="padding-top: 0;">
+        <div class="section__inner">
+            <div class="visit-grid">
+
+                <div class="visit-card">
+                    <p class="visit-card__status">Open Now &middot; Year-Round</p>
+                    <h2 class="visit-card__title">Park Provisions</h2>
+                    <p class="visit-card__text">A rotating selection of originals and prints is on display daily &mdash; a convenient spot to see the work up close any time of year.</p>
+                    <div class="visit-card__detail">
+                        <p class="contact__detail-label">Address</p>
+                        <p class="contact__detail-value">10126 US Highway 2 E, Coram, MT 59913</p>
+                    </div>
+                    <div class="visit-card__detail">
+                        <p class="contact__detail-label">Phone</p>
+                        <p class="contact__detail-value"><a href="tel:+14068710311">(406) 871-0311</a></p>
+                    </div>
+                    <div class="visit-card__detail">
+                        <p class="contact__detail-label">Website</p>
+                        <p class="contact__detail-value"><a href="https://parkprovisionsglacier.com" target="_blank" rel="noopener">parkprovisionsglacier.com</a></p>
+                    </div>
+                    <div class="visit-card__detail">
+                        <p class="contact__detail-label">Hours</p>
+                        <p class="contact__detail-value">Sun&ndash;Wed 10am&ndash;6pm &middot; Thu&ndash;Sat 10am&ndash;8pm<br>Lunch 11am&ndash;4pm daily &middot; Dinner Thu&ndash;Sat 5&ndash;8pm</p>
+                    </div>
+                </div>
+
+                <div class="visit-card">
+                    <p class="visit-card__status visit-card__status--seasonal">My Main Gallery &middot; Reopens in Spring</p>
+                    <h2 class="visit-card__title">Montana Fur Traders Gallery</h2>
+                    <p class="visit-card__text">My main gallery partner, carrying a curated selection of my work each season. Closed for the winter &mdash; check back in spring, or join the collector newsletter below and I&rsquo;ll let you know when it reopens.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Arrange a Private Viewing CTA -->
+    <section class="section--commission section--centered">
+        <div class="section__inner">
+            <header class="section__header">
+                <h2 class="section__title">Want to See a Specific Piece?</h2>
+                <hr class="section__divider">
+            </header>
+            <p class="commission__text" style="max-width: 560px; margin: 0 auto 2rem;">
+                If you&rsquo;re interested in a particular painting, or want to talk through a commission, I&rsquo;m happy to meet in person.
+                Park Provisions is just a few blocks from my studio, so grabbing a coffee there to look at the work together is easy to arrange &mdash; just reach out and we&rsquo;ll find a time.
+            </p>
+            <a href="contact.html" class="commission__cta">Arrange a Private Viewing &rarr;</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p class="footer__text">&copy; 2026 <span class="footer__brand">Riverbend Art</span>. All rights reserved.</p>
+        <a href="contact.html#collector-signup" class="footer__signup-link">Join Riverbend First Look</a>
+    </footer>
+
+    <script src="js/main.js?v=20260606a"></script>
+</body>
+</html>

@@ -183,6 +183,23 @@ const PRINT_PRICES = {
     }
 };
 
+/* --- Original Painting — Discount Codes ---
+   Lets newsletter/collector-list perks (e.g. "First Look" subscriber-only
+   discounts) be redeemed at checkout on the original-painting buy panel.
+   Matched case-insensitively. appliesToSeries scopes a code to one
+   `series` value from paintings.json (e.g. 'glacier-glow'); omit it to
+   let a code apply to any original.
+
+   IMPORTANT: this runs entirely client-side — there is no backend that
+   re-validates the order total, so this (like the rest of checkout) relies
+   on buyer trust rather than server-side enforcement. Fine for low-volume,
+   relationship-based promotions; not meant to withstand a determined bad
+   actor poking at browser dev tools.
+   ----------------------------------------------------------- */
+const DISCOUNT_CODES = {
+    'GLOW': { percentOff: 30, appliesToSeries: 'glacier-glow', label: 'First Look — 30% off Glacier Glow originals' }
+};
+
 /* --- Site Feature Flags ---
    Toggle features without touching UI code.
    ----------------------------------------------------------- */

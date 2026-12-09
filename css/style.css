@@ -638,9 +638,87 @@ p {
     line-height: 1;
 }
 
+.orig-panel__price-was {
+    font-size: 1rem;
+    color: var(--color-text-muted);
+    text-decoration: line-through;
+}
+
 .orig-panel__note {
     font-size: 0.8rem;
     color: var(--color-text-muted);
+}
+
+.orig-panel__promo {
+    margin-bottom: 1.25rem;
+}
+
+.orig-panel__promo-toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    color: var(--color-accent);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.orig-panel__promo-form {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+}
+
+.orig-panel__promo-form[hidden] {
+    display: none;
+}
+
+.orig-panel__promo-input {
+    flex: 1;
+    padding: 0.6rem 0.75rem;
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    border: 1px solid var(--color-border);
+    background: var(--color-white);
+    color: var(--color-text);
+}
+
+.orig-panel__promo-apply {
+    padding: 0.6rem 1rem;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-text);
+    background: transparent;
+    border: 1px solid var(--color-text);
+    cursor: pointer;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.orig-panel__promo-apply:hover {
+    background: var(--color-text);
+    color: var(--color-white);
+}
+
+.orig-panel__promo-input:disabled,
+.orig-panel__promo-apply:disabled {
+    opacity: 0.6;
+    cursor: default;
+}
+
+.orig-panel__promo-message {
+    margin: 0.5rem 0 0;
+    font-size: 0.8rem;
+}
+
+.orig-panel__promo-message--error {
+    color: #a84343;
+}
+
+.orig-panel__promo-message--success {
+    color: var(--color-accent);
 }
 
 .orig-panel__paypal-container {
@@ -1667,6 +1745,57 @@ p {
     border: 0;
 }
 
+/* --- In Person / Visit Page --- */
+.visit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.visit-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-border);
+    padding: 2.5rem;
+}
+
+.visit-card__status {
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    font-style: italic;
+    margin-bottom: 0.75rem;
+}
+
+.visit-card__status--seasonal {
+    color: var(--color-text-muted);
+}
+
+.visit-card__title {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--color-text);
+    margin-bottom: 1rem;
+}
+
+.visit-card__text {
+    font-size: 0.95rem;
+    color: var(--color-text-light);
+    line-height: 1.75;
+    margin-bottom: 1.5rem;
+}
+
+.visit-card__detail {
+    margin-bottom: 1.25rem;
+}
+
+.visit-card__detail:last-child {
+    margin-bottom: 0;
+}
+
 /* --- Utility --- */
 .spacer { height: var(--nav-height); }
 
@@ -1680,7 +1809,8 @@ p {
     .about__layout,
     .contact__layout,
     .section__inner--two-col,
-    .commission-grid {
+    .commission-grid,
+    .visit-grid {
         grid-template-columns: 1fr;
         gap: 3rem;
     }
