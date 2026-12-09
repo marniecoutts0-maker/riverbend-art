@@ -195,7 +195,7 @@ window.PAINTINGS_DATA = [
         "orientation": "portrait",
         "printAvailable": false,
         "framed": true,
-        "price": 310,
+        "price": 286,
         "series": "glacier-glow"
     },
     {
